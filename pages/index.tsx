@@ -1,16 +1,14 @@
-import MobileMenu from "@/components/MobileMenu";
-import Navbar from "@/components/Navbar";
+import SiteHeader from "@/components/SiteHeader";
 import About from "@/sections/About";
 import Home from "@/sections/Home";
-import Skills from "@/sections/Skills";
-import Projects from "@/sections/Projects";
+import Education from "@/sections/Education";
 import Contact from "@/sections/Contact";
-import Experience from "@/sections/Experience"
-import React, { useEffect, useState } from "react";
-import AOS from "aos";
-import "aos/dist/aos.css";
+import SiteFooter from "@/components/SiteFooter";
+import Experience from "@/sections/Experience";
 import { NextSeo } from "next-seo";
 import { GetStaticPropsContext } from "next";
+import { useRouter } from "next/router";
+import { useTranslations } from "next-intl";
 
 export async function getStaticProps({ locale }: GetStaticPropsContext) {
   return {
@@ -20,73 +18,47 @@ export async function getStaticProps({ locale }: GetStaticPropsContext) {
   };
 }
 
-const Index = () => {
-  const [nav, setNav] = useState(false);
-  const openMenu = () => setNav(true);
-  const closeMenu = () => setNav(false);
+const SITE = "https://ju-couto.vercel.app";
 
-  useEffect(() => {
-    AOS.init({
-      disable: false,
-      startEvent: "DOMContentLoaded",
-      initClassName: "aos-init",
-      animatedClassName: "aos-animate",
-      useClassNames: false,
-      disableMutationObserver: false,
-      debounceDelay: 50,
-      throttleDelay: 99,
-      offset: 120,
-      delay: 0,
-      duration: 400,
-      easing: "ease",
-      once: false,
-      mirror: false,
-      anchorPlacement: "top-bottom",
-    });
-  }, []);
+const Index = () => {
+  const t = useTranslations("Seo");
+  const { locale } = useRouter();
+  const url = locale === "pt-BR" ? `${SITE}/pt-BR` : SITE;
 
   return (
     <>
       <NextSeo
-        title="Julia Couto — Desenvolvedora Full Stack"
-        description="Portfólio de Julia Couto — Desenvolvedora Full Stack com foco em frontend e produto. Mais de 4 anos de experiência com React, Next.js, Node.js, Ruby on Rails e mais."
-        canonical="https://ju-couto.vercel.app/"
+        title={t("title")}
+        description={t("description")}
+        canonical={url}
+        languageAlternates={[
+          { hrefLang: "en-US", href: SITE },
+          { hrefLang: "pt-BR", href: `${SITE}/pt-BR` },
+          { hrefLang: "x-default", href: SITE },
+        ]}
         openGraph={{
           type: "website",
-          url: "https://ju-couto.vercel.app/",
-          title: "Julia Couto — Desenvolvedora Full Stack",
-          description:
-            "Desenvolvedora Full Stack com foco em frontend e produto. Confira meus projetos e entre em contato.",
-          locale: "pt_BR",
+          url,
+          title: t("title"),
+          description: t("description"),
+          locale: t("ogLocale"),
           siteName: "Julia Couto",
         }}
-        twitter={{
-          cardType: "summary_large_image",
-        }}
+        twitter={{ cardType: "summary" }}
         additionalMetaTags={[
-          {
-            name: "google-site-verification",
-            content: "Ok-TWguQLx3U9d9yqJ-ReTp9pIe59kUp032tlA2Qk-k",
-          },
-          {
-            name: "keywords",
-            content:
-              "desenvolvedora full stack, frontend, React, Next.js, Node.js, Ruby on Rails, Julia Couto, portfolio",
-          },
+          { name: "google-site-verification", content: "Ok-TWguQLx3U9d9yqJ-ReTp9pIe59kUp032tlA2Qk-k" },
+          { name: "keywords", content: t("keywords") },
         ]}
       />
-      <div className="overflow-x-hidden">
-        <div>
-          <MobileMenu nav={nav} closeMenu={closeMenu} />
-          <Navbar openMenu={openMenu} />
-          <Home />
-          <About />
-          <Experience />
-          <Skills />
-          <Projects />
-          <Contact />
-        </div>
-      </div>
+      <SiteHeader />
+      <main id="content">
+        <Home />
+        <About />
+        <Experience />
+        <Education />
+        <Contact />
+      </main>
+      <SiteFooter />
     </>
   );
 };

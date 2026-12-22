@@ -1,51 +1,38 @@
-import React from "react";
-import { MdSaveAlt } from "react-icons/md";
-import useDownloader from "react-use-downloader";
 import { useTranslations } from "next-intl";
+
+const TOOL_KEYS = ["t1", "t2", "t3", "t4", "t5"] as const;
 
 const About = () => {
   const t = useTranslations("About");
-  const { download } = useDownloader();
-  const fileUrl = t("srcPdf");
-  const filename = "julia-couto-cv.pdf";
 
   return (
-    <div
-      className="bg-purple-darkest md:py-[9rem] text-white section"
-      id="about"
-    >
-      <div className="mx-auto w-[80%] flex flex-col items-center">
-        <div
-          data-aos="fade-down"
-          className="flex flex-col items-center justify-center w-full"
-        >
-          <h2 className="uppercase text-cabin text-4xl md:text-5xl font-extrabold md:self-start self-center">
-            {t("title")}
-          </h2>
-
-          <div className="mt-6 font-opensans md:w-[80%] text-lg flex flex-col gap-4 md:self-start">
+    <section id="about" className="ds sec" aria-labelledby="h-about">
+      <div className="wrap">
+        <h2 id="h-about">{t("title")}</h2>
+        <div className="about-grid">
+          <div className="about-text">
             <p>
-              <span className="text-purple-light font-bold">
-                {t("introduction")}
-              </span>{" "}
-              {t("introductionText")}
+              <strong>{t("hello")}</strong> {t("p1")}
             </p>
-            <p>{t("paragraphTwo")}</p>
-            <p>{t("paragraphThree")}</p>
+            <p>{t("p2")}</p>
+            <p className="facts">{t("languages")}</p>
+          </div>
+          <div>
+            <h3 id="h-tools" className="toolhead">
+              {t("toolsTitle")}
+            </h3>
+            <dl className="tools" aria-labelledby="h-tools">
+              {TOOL_KEYS.map((k) => (
+                <div key={k}>
+                  <dt>{t(`tools.${k}.name`)}</dt>
+                  <dd>{t(`tools.${k}.items`)}</dd>
+                </div>
+              ))}
+            </dl>
           </div>
         </div>
-
-        <div className="mt-10 md:self-start" data-aos="fade-up">
-          <button
-            onClick={() => download(fileUrl, filename)}
-            className="cursor-pointer flex gap-2 text-lg border-violet border-2 rounded-md p-3 font-medium hover:bg-purple-blue hover:scale-105 hover:text-white transition-all duration-300 ease-in-out"
-          >
-            <span>{t("download")}</span>
-            <MdSaveAlt className="w-6 h-6" />
-          </button>
-        </div>
       </div>
-    </div>
+    </section>
   );
 };
 

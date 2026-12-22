@@ -1,78 +1,152 @@
 {
+  "Seo": {
+    "title": "Julia Couto — Product Engineer AI-first · Full Stack",
+    "description": "Portfólio de Julia Couto, engenheira de produto AI-first e desenvolvedora full stack. Uso IA para criar, decidir e entregar produtos web com React, Next.js e Node.js.",
+    "keywords": "engenheira de produto, product engineer, AI-first, full stack, React, Next.js, Node.js, Julia Couto, portfólio",
+    "ogLocale": "pt_BR"
+  },
+  "Header": {
+    "skip": "Pular para o conteúdo",
+    "navLabel": "Principal",
+    "about": "Sobre",
+    "experience": "Experiência",
+    "education": "Formação",
+    "contact": "Contato",
+    "menu": "Menu",
+    "close": "Fechar",
+    "toDark": "Mudar para o tema escuro",
+    "toLight": "Mudar para o tema claro",
+    "newTab": "(abre em nova aba)"
+  },
   "Home": {
-    "position": "Desenvolvedora Full Stack",
-    "ctaProjects": "Ver projetos",
-    "ctaContact": "Entre em contato"
+    "lead": "Sou AI-first: uso IA para criar, decidir e entregar produtos web.",
+    "now": "<strong>Engenheira de Produto na InHire</strong> desde setembro de 2024. Trabalho com desenvolvimento web desde 2022.",
+    "cv": "Baixar CV",
+    "cvFormat": "(PDF)",
+    "cvHref": "/cv_portugues.pdf",
+    "contact": "Entre em contato",
+    "avatarAlt": "Avatar ilustrado da Julia Couto"
   },
   "About": {
-    "title": "Sobre Mim",
-    "introduction": "Olá! Eu sou a Julia.",
-    "introductionText": "Desenvolvedora Full Stack com mais de 4 anos de experiência e uma atenção genuína por interfaces que fazem sentido para quem usa. Meu trabalho vive na interseção entre código e produto: escrevo lógica de negócio tanto quanto penso em hierarquia visual, e raramente consigo separar as duas coisas.",
-    "paragraphTwo": "Ao longo dos anos, desenvolvi uma visão ampla do ciclo de produto — o que me permite tomar decisões técnicas com contexto real, não só especificações.",
-    "paragraphThree": "Hoje incorporo IA no meu fluxo de trabalho — com ferramentas como Claude AI e Cursor — não para substituir o raciocínio, mas para amplificar a entrega com mais qualidade e velocidade.",
-    "download": "Baixar CV",
-    "srcPdf": "/cv_portugues.pdf"
-  },
-  "Contact": {
-    "title": "Entre em contato",
-    "nameForm": "Nome",
-    "subjectForm": "Assunto",
-    "messageForm": "Mensagem",
-    "send": "Enviar",
-    "sending": "Enviando",
-    "success": "Mensagem enviada com sucesso!",
-    "sucessText": "Obrigada por entrar em contato. Responderei o mais rápido possível.",
-    "error": "Ops!",
-    "errorText": "Desculpe, ocorreu um erro ao enviar sua mensagem. Por favor, tente novamente mais tarde."
-  },
-  "Skills": {
-    "title": "Habilidades",
-    "frontend": "Frontend",
-    "backend": "Backend & Banco de Dados",
-    "tools": "Ferramentas",
-    "ai": "Inteligência Artificial"
-  },
-  "Projects": {
-    "title": "Projetos",
-    "emptyTitle": "Em Breve",
-    "emptyDescription": "Este é um projeto incrível que estará disponível em breve. Fique ligado para descobrir uma variedade de novidades e recursos emocionantes!",
-    "emptyImageSrc": "/images/novidade-em-breve.png"
-  },
-  "Navbar": {
-    "home": "Início",
-    "about": "Sobre",
-    "skills": "Habilidades",
-    "projects": "Projetos",
-    "contact": "Contato",
-    "experience": "Experiência"
+    "title": "Sobre",
+    "hello": "Olá! Eu sou a Julia, engenheira de produto AI-first.",
+    "p1": "Uso IA em todo o fluxo, hoje com o Claude Code: para entender o problema, decidir o que construir e entregar com qualidade.",
+    "p2": "No meu trabalho, código e produto andam juntos: cuido da lógica de negócio com a mesma atenção que dou à interface, sempre pensando em quem vai usar.",
+    "languages": "Falo português (nativo), inglês (B2) e francês (intermediário).",
+    "toolsTitle": "Com o que trabalho",
+    "tools": {
+      "t1": {
+        "name": "IA aplicada",
+        "items": "Agentes de IA, integração com LLMs"
+      },
+      "t2": {
+        "name": "Frontend",
+        "items": "React, Next.js, TypeScript, Tailwind, Emotion, Sass"
+      },
+      "t3": {
+        "name": "Backend",
+        "items": "Node.js, Koa.js, Nest.js, Ruby on Rails, Python"
+      },
+      "t4": {
+        "name": "Dados e busca",
+        "items": "PostgreSQL, MySQL, DynamoDB, Typesense, Algolia"
+      },
+      "t5": {
+        "name": "Cloud e testes",
+        "items": "AWS, Docker, Vercel, GitHub Actions, Jest, Cypress"
+      }
+    }
   },
   "Experience": {
-  "title": "Experiência",
-  "exp1": {
-    "role": "Engenheira de Software Full Stack",
-    "company": "InHire",
-    "period": "Set 2024 - Presente",
-    "b1": "Desenvolvimento de funcionalidades com foco em usabilidade, acessibilidade e performance",
-    "b2": "Otimização de performance com React Query e buscas eficientes com Typesense/Algolia",
-    "b3": "Entrega de fluxos estratégicos com impacto em OKRs, aumentando adoção mensal (transferência de candidatos, cancelamento de propostas e automações)",
-    "b4": "Uso contínuo de IA (Claude, Cursor) para ganho de produtividade, qualidade de código e velocidade de entrega"
+    "title": "Experiência",
+    "jobs": [
+      {
+        "role": "Engenheira de Produto",
+        "company": "InHire",
+        "start": "set 2024",
+        "end": "atual",
+        "from": "2024-09",
+        "current": true,
+        "items": [
+          "Hoje atuo no time de retenção e participo das decisões técnicas das funcionalidades que entregamos.",
+          "Trabalhei nas funcionalidades de IA do produto e nas automações de triagem de candidatos; no agente de triagem, implementei um critério de avaliação e ajustei a interface.",
+          "Entreguei funcionalidades ligadas às metas de adoção do produto: transferir candidatos entre vagas e cancelar propostas.",
+          "Melhorei a busca de talentos com novos filtros (Typesense e Algolia) e deixei as telas mais rápidas com cache (React Query)."
+        ]
+      },
+      {
+        "role": "Desenvolvedora Full Stack Pleno",
+        "company": "CUBi Energia",
+        "start": "mar 2024",
+        "end": "ago 2024",
+        "from": "2024-03",
+        "to": "2024-08",
+        "items": [
+          "Liderei a atualização do Next.js e das dependências do projeto, com ganho de compatibilidade e desempenho.",
+          "Construí do front-end ao back-end o download de faturas em lote (Koa.js, AWS Lambda e S3).",
+          "Implementei o novo visual do site, seguindo a nova identidade da marca."
+        ]
+      },
+      {
+        "role": "Desenvolvedora Full Stack",
+        "company": "Simbiose Ventures",
+        "start": "jan 2022",
+        "end": "fev 2024",
+        "from": "2022-01",
+        "to": "2024-02",
+        "items": [
+          "Liderei a troca de uma plataforma low-code por um sistema próprio, em Vue.js e Python.",
+          "Projetei e implementei um marketplace com Ruby on Rails e JavaScript.",
+          "Fui mentora de desenvolvedores front-end júnior, com foco em boas práticas de código e de UX.",
+          "Trabalhei no front-end React de uma plataforma de entrega de refeições."
+        ]
+      },
+      {
+        "role": "Estagiária de Desenvolvimento",
+        "company": "Embraer",
+        "start": "mar 2020",
+        "end": "dez 2021",
+        "from": "2020-03",
+        "to": "2021-12",
+        "items": [
+          "Desenvolvi e mantive a aplicação de gestão de ensaios de voo (PHP e JavaScript).",
+          "Automatizei processos no SAP com macros e reduzi o tempo gasto nas áreas de Compras de Reparo e Ensaios em Voo."
+        ]
+      }
+    ]
   },
-  "exp2": {
-    "role": "Desenvolvedora Full Stack Pleno",
-    "company": "CUBi Energia",
-    "period": "Mar 2024 - Ago 2024",
-    "b1": "Atualização do React e dependências, melhorando performance e estabilidade",
-    "b2": "Implementação de download em massa com React, Koa.js, AWS Lambda e S3",
-    "b3": "Manutenção e evolução de integração com API de faturamento"
+  "Education": {
+    "title": "Formação",
+    "school": "Universidade de Taubaté",
+    "degree": "Bacharelado em Sistemas de Informação",
+    "thesis": "TCC: <cite>Além da Estética: priorizando a usabilidade e a acessibilidade em interfaces web.</cite> Comparei duas versões do mesmo formulário com um verificador automático de acessibilidade (axe-core): de 4 tipos de violação para nenhuma."
   },
-  "exp3": {
-    "role": "Desenvolvedora Web",
-    "company": "Simbiose Ventures",
-    "period": "Jan 2022 - Fev 2024",
-    "b1": "Migração de plataforma low-code para arquitetura escalável com Vue.js e Python",
-    "b2": "Desenvolvimento de marketplace com Ruby on Rails e JavaScript",
-    "b3": "Contribuição em projetos com React, melhorando performance e consistência de UI",
-    "b4": "Mentoria de desenvolvedores frontend júnior"
+  "Contact": {
+    "title": "Contato",
+    "intro": "Estou aberta a vagas de Product Engineer e Full Stack. Mande uma mensagem pelo formulário ou escreva para:",
+    "email": "jcouto.dev@gmail.com",
+    "cv": "Baixar CV",
+    "cvFormat": "(PDF)",
+    "cvHref": "/cv_portugues.pdf",
+    "name": "Nome",
+    "emailLabel": "E-mail",
+    "message": "Mensagem",
+    "required": "(obrigatório)",
+    "errName": "Escreva seu nome.",
+    "errEmailEmpty": "Escreva seu e-mail para eu poder responder.",
+    "errEmailAt": "Confira o e-mail: falta o @, como em nome@empresa.com.",
+    "errEmailDomain": "Confira o e-mail: falta o domínio, como em nome@empresa.com.",
+    "errEmailSpace": "Confira o e-mail: tire os espaços.",
+    "errMessage": "Escreva sua mensagem.",
+    "send": "Enviar mensagem",
+    "sending": "Enviando…",
+    "sendingNote": "Enviando mensagem…",
+    "ok": "Mensagem enviada. Vou responder no e-mail que você informou.",
+    "fail": "Não consegui enviar agora. Sua mensagem continua aqui: tente de novo ou escreva para <mail>jcouto.dev@gmail.com</mail>.",
+    "subject": "Portfólio: mensagem de {name}"
+  },
+  "Footer": {
+    "made": "feito com Next.js",
+    "source": "ver código"
   }
-}
 }
