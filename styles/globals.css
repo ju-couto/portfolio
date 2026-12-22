@@ -115,6 +115,15 @@ body {
   border: 0; border-radius: 8px; background: none; color: var(--ink); cursor: pointer;
 }
 .bar-theme:hover { background: var(--tint); }
+.bar-theme { position: relative; }
+/* Visually hidden name that becomes a small tooltip on hover or keyboard focus. */
+.bar-tip { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.bar-theme:hover .bar-tip, .bar-theme:focus-visible .bar-tip {
+  width: auto; height: auto; overflow: visible; clip: auto;
+  top: calc(100% + 8px); right: 0; z-index: 60; pointer-events: none;
+  padding: 6px 10px; border-radius: 6px; background: var(--ink); color: var(--bg);
+  font-size: 0.875rem; font-weight: 500; line-height: 1.3;
+}
 .icon-sun { display: none; }
 html[data-theme="dark"] .icon-sun { display: block; }
 html[data-theme="dark"] .icon-moon { display: none; }

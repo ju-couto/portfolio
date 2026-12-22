@@ -107,9 +107,10 @@ export default function SiteHeader() {
               </Link>
             ))}
           </span>
-          <button type="button" className="bar-theme" title={themeLabel} onClick={toggle}>
+          {/* No title attribute: it would repeat the name. The label doubles as a tooltip on hover and keyboard focus. */}
+          <button type="button" className="bar-theme" onClick={toggle}>
             <ThemeIcons />
-            <span className="sr-only">{themeLabel}</span>
+            <span className="bar-tip">{themeLabel}</span>
           </button>
           <button
             type="button"
