@@ -24,6 +24,8 @@ const Index = () => {
   const t = useTranslations("Seo");
   const { locale } = useRouter();
   const url = locale === "pt-BR" ? `${SITE}/pt-BR` : SITE;
+  // Share image per language, 1200x630; crawlers need an absolute URL.
+  const ogImage = `${SITE}/og/og-${locale === "pt-BR" ? "pt-BR" : "en-US"}.png`;
 
   return (
     <>
@@ -43,11 +45,14 @@ const Index = () => {
           description: t("description"),
           locale: t("ogLocale"),
           siteName: "Julia Couto",
+          images: [{ url: ogImage, width: 1200, height: 630, alt: t("ogAlt"), type: "image/png" }],
         }}
-        twitter={{ cardType: "summary" }}
+        twitter={{ cardType: "summary_large_image" }}
         additionalMetaTags={[
           { name: "google-site-verification", content: "Ok-TWguQLx3U9d9yqJ-ReTp9pIe59kUp032tlA2Qk-k" },
           { name: "keywords", content: t("keywords") },
+          { name: "twitter:image", content: ogImage },
+          { name: "twitter:image:alt", content: t("ogAlt") },
         ]}
       />
       <SiteHeader />

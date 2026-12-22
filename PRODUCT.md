@@ -27,7 +27,7 @@ Reading the TCC in depth is not a success goal; it is supporting evidence.
 
 **AI-first Product Engineer · Full Stack.** A product engineer who uses AI across the whole flow (understanding the problem, deciding what to build, shipping), takes part in decisions, not only in code, and works on AI features (agents, LLM integration). AI is her identity here, so repeated mentions are intentional, not redundancy. Usability and accessibility are her foundation, backed by her undergraduate research (TCC), not just a claim.
 
-Confirmed hero line (pt-BR, 2026-12-21): "Sou AI-first: uso IA para criar, decidir e entregar produtos web." (en: "I’m AI-first: I use AI to create, decide on and ship web products.") It replaces "Construo produtos web com IA e participo das decisões, não só do código." Avoid "IA em produção" in visitor-facing copy. The Sobre opens with "Olá! Eu sou a Julia, engenheira de produto AI-first." and keeps the personal tone. AI tools on the site: Claude Code only (her current tool); the CVs list Claude Code and Cursor.
+Confirmed hero line (pt-BR, 2026-12-21): "Sou AI-first: uso IA para criar, decidir e entregar produtos web." (en: "I’m AI-first: I use AI to create, decide on and ship web products.") It replaces "Construo produtos web com IA e participo das decisões, não só do código." Avoid "IA em produção" in visitor-facing copy. The Sobre opens with "Olá! Eu sou a Julia, engenheira de produto." (2026-12-22: "AI-first" stays only in the hero, title and meta description, so it is not repeated) and keeps the personal tone. AI tools on the site and in the CVs: Claude Code and Cursor.
 
 The site and README still say "Full Stack Developer" / "Desenvolvedora Full Stack"; the repositioning is in progress (see Capabilities and Constraints).
 

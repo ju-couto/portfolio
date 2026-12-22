@@ -3,7 +3,8 @@
     "title": "Julia Couto — AI-first Product Engineer · Full Stack",
     "description": "Portfolio of Julia Couto, an AI-first product engineer and full stack developer. I use AI to create, decide on and ship web products with React, Next.js and Node.js.",
     "keywords": "product engineer, AI-first, full stack developer, React, Next.js, Node.js, Julia Couto, portfolio",
-    "ogLocale": "en_US"
+    "ogLocale": "en_US",
+    "ogAlt": "Julia Couto, Product Engineer · Full Stack"
   },
   "Header": {
     "skip": "Skip to content",
@@ -29,8 +30,8 @@
   },
   "About": {
     "title": "About",
-    "hello": "Hi! I’m Julia, an AI-first product engineer.",
-    "p1": "I use AI across the whole flow, today with Claude Code: to understand the problem, decide what to build and ship with quality.",
+    "hello": "Hi! I’m Julia, a product engineer.",
+    "p1": "Day to day, I use Claude Code and Cursor to analyze code, implement, refactor and test. I also work with AI inside the product, on features such as agents and LLM integration.",
     "p2": "In my work, code and product go hand in hand: I give business logic the same care I give the interface, always thinking about who will use it.",
     "languages": "I speak Portuguese (native), English (B2) and French (intermediate).",
     "toolsTitle": "What I work with",

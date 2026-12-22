@@ -3,7 +3,8 @@
     "title": "Julia Couto — Product Engineer AI-first · Full Stack",
     "description": "Portfólio de Julia Couto, engenheira de produto AI-first e desenvolvedora full stack. Uso IA para criar, decidir e entregar produtos web com React, Next.js e Node.js.",
     "keywords": "engenheira de produto, product engineer, AI-first, full stack, React, Next.js, Node.js, Julia Couto, portfólio",
-    "ogLocale": "pt_BR"
+    "ogLocale": "pt_BR",
+    "ogAlt": "Julia Couto, Engenheira de Produto · Full Stack"
   },
   "Header": {
     "skip": "Pular para o conteúdo",
@@ -29,8 +30,8 @@
   },
   "About": {
     "title": "Sobre",
-    "hello": "Olá! Eu sou a Julia, engenheira de produto AI-first.",
-    "p1": "Uso IA em todo o fluxo, hoje com o Claude Code: para entender o problema, decidir o que construir e entregar com qualidade.",
+    "hello": "Olá! Eu sou a Julia, engenheira de produto.",
+    "p1": "No dia a dia, uso Claude Code e Cursor para analisar código, implementar, refatorar e testar. Também trabalho com IA dentro do produto, em funcionalidades como agentes e integração com LLMs.",
     "p2": "No meu trabalho, código e produto andam juntos: cuido da lógica de negócio com a mesma atenção que dou à interface, sempre pensando em quem vai usar.",
     "languages": "Falo português (nativo), inglês (B2) e francês (intermediário).",
     "toolsTitle": "Com o que trabalho",
