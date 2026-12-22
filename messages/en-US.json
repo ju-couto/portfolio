@@ -69,7 +69,7 @@
         "from": "2024-09",
         "current": true,
         "items": [
-          "I’m currently on the retention team, taking part in the technical decisions for the features we ship.",
+          "I discuss solutions with product and design before coding, contribute to technical specs, simplify scope when it makes sense, and proactively raise usability and accessibility improvements.",
           "Worked on the product’s AI features and candidate-screening automations; on the screening agent, I implemented an evaluation criterion and adjusted the interface.",
           "Delivered features tied to the product’s adoption goals: moving candidates between jobs and cancelling offers.",
           "Improved talent search with new filters (Typesense and Algolia) and made screens faster with caching (React Query)."

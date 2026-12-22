@@ -69,7 +69,7 @@
         "from": "2024-09",
         "current": true,
         "items": [
-          "Hoje atuo no time de retenção e participo das decisões técnicas das funcionalidades que entregamos.",
+          "Discuto as soluções com produto e design antes de codar, participo da especificação técnica, simplifico o escopo quando faz sentido e aponto melhorias de usabilidade e acessibilidade por iniciativa própria.",
           "Trabalhei nas funcionalidades de IA do produto e nas automações de triagem de candidatos; no agente de triagem, implementei um critério de avaliação e ajustei a interface.",
           "Entreguei funcionalidades ligadas às metas de adoção do produto: transferir candidatos entre vagas e cancelar propostas.",
           "Melhorei a busca de talentos com novos filtros (Typesense e Algolia) e deixei as telas mais rápidas com cache (React Query)."
