@@ -40,3 +40,10 @@ next-env.d.ts
 
 # internal notes
 PRODUCT.md
+
+# AI and design tooling (local configuration)
+.agents/
+.claude/
+.codex/
+.impeccable/
+skills-lock.json
